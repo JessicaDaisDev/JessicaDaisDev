@@ -1,62 +1,75 @@
 # Hi, I'm Jessica Dais! 👋
 
-### Aspiring Technology Professional | Web Development Student
+### Early-Career Software Developer | Software QA & Technical Support | Python, SQL, AWS
 
-I'm a career-changing technology student currently studying Web Development at **Red Rocks Community College**.
+I'm a technology professional transitioning into software development,
+quality assurance, and technical support through hands-on projects
+and continued education.
 
-I hold a **Bachelor's Degree in Technical Management from DeVry University** and bring a strong background in data management, research, organization, and professional communication.
+I hold a bachelor's degree in Technical Management from DeVry University
+and am currently studying web development at Red Rocks Community College.
 
-I'm developing my technical skills through coursework and independent projects, with an interest in exploring **web development, software quality assurance, data analysis, cloud computing, and cybersecurity**.
+I'm passionate about problem-solving, investigating unexpected behavior,
+and understanding how technology works.
 
-My goal is to continue learning, build practical applications, and contribute to a technology team where I can grow professionally.
+## Featured Projects
 
-## 💻 Technical Skills & Learning
+### [Tired Eyes — Python Screen-Break Reminder](https://github.com/JessicaDaisDev/tired-eyes)
 
-- **Python:** Functions, loops, lists, conditional logic, input validation, exception handling, and basic automation
-- **SQL:** Foundational database concepts and querying
-- **AWS:** Introductory cloud computing concepts and services
-- **Additional Skills:** Microsoft Excel, data management, research, documentation, and troubleshooting
+An individually developed Python application featuring:
 
-## 🚀 Featured Project
-
-### [Tired Eyes — Python Screen Break Reminder](https://github.com/JessicaDaisDev/tired-eyes)
-
-An independently developed Python application designed to encourage regular screen breaks for students and computer users.
-
-**Key features:**
 - Customizable break intervals
-- Interactive menu for adding, viewing, and deleting reminders
+- Interactive menu-driven functionality
 - Randomized break activities
-- Input validation and error handling
-- Automated countdown timer
+- Input validation and exception handling
+- Automated countdown timers
 
-🎥 [Watch My Tired Eyes Project Presentation](https://youtu.be/SUfNT46Fnfc)
+Source code, project documentation, and a recorded walkthrough
+are available in the repository.
 
-## 📚 Currently Learning
+### [SQL & MySQL Portfolio](https://github.com/JessicaDaisDev/sql-projects)
 
-- Web development fundamentals
-- Python programming and problem-solving
-- SQL database concepts
-- AWS cloud computing fundamentals
-- GitHub and version control
+A relational database project demonstrating:
 
-## 🎯 Career Interests
+- Database design, querying, and management
+- Joins, subqueries, views, and indexes
+- Stored procedures, triggers, and transactions
+- Defect reproduction and data validation
+- MySQL container configuration using Docker
+- Git version control and technical documentation
 
-I'm exploring entry-level opportunities in:
+All seven project sections were executed and validated using MySQL 8.4.
 
-- IT and Application Support
-- Software Quality Assurance
-- Web Development
-- Data and Database Support
-- Cloud Computing and Cybersecurity
+## Technical Skills
 
-I'm especially interested in **fully remote opportunities** that offer professional growth and opportunities to expand my technical skills.
+| Area | Skills |
+|---|---|
+| Programming | Python, functions, loops, exception handling |
+| Databases | SQL, MySQL, CRUD, relational database design |
+| Quality Assurance | Manual testing, defect reporting, test validation, troubleshooting |
+| Cloud Computing (Academic Labs) | AWS EC2, IAM, VPC, RDS, EBS, Lambda, CloudWatch |
+|Development Tools | Git, GitHub, Codespaces, VS Code, Docker |
+| Systems | Linux command line, AWS Session Manager |
 
-## 🔗 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/jessica-dais-64ab1546/)
-- [Explore My GitHub Projects](https://github.com/JessicaDaisDev?tab=repositories)
+## Currently Learning
 
----
+- Web development
+- REST APIs, HTTP and JSON fundamentals
+- Software testing and test automation, including sanity and regression testing
+- Python application development
 
-*Building skills, solving problems, and learning something new with every project.*
+## Career Interests
+
+I'm actively seeking entry-level remote opportunities in:
+
+- Software development
+- Software quality assurance
+- IT and application support
+
+I value continuous learning, collaboration, technical accuracy,
+and solutions that are thoroughly tested and documented.
+
+## Connect With Me
+
+[LinkedIn](https://linkedin.com/in/jessica-dais-64ab1546/)
