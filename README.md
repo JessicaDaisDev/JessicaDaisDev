@@ -40,6 +40,22 @@ A relational database project demonstrating:
 
 All seven project sections were executed and validated using MySQL 8.4.
 
+### [CloudQA — Defect Tracking & QA Automation](https://github.com/JessicaDaisDev/CloudQA)
+
+A Python-based defect tracking application demonstrating:
+
+- REST API development using FastAPI
+- NoSQL database integration using DynamoDB Local and Boto3
+- CRUD operations, input validation, and exception handling
+- Manual functional, negative, and regression testing
+- Automated unit, database integration, and API testing using pytest
+- Docker container management
+- Continuous integration and troubleshooting using GitHub Actions
+
+All 22 automated tests passed successfully in the GitHub Actions CI pipeline. AWS cloud deployment is planned as the next milestone.
+
+[![CloudQA CI](https://github.com/JessicaDaisDev/CloudQA/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JessicaDaisDev/CloudQA/actions/workflows/ci.yml)
+
 ## Technical Skills
 
 | Area | Skills |
