@@ -60,20 +60,23 @@ All 22 automated tests passed successfully in the GitHub Actions CI pipeline. AW
 
 | Area | Skills |
 |---|---|
-| Programming | Python, functions, loops, exception handling |
-| Databases | SQL, MySQL, CRUD, relational database design |
-| Quality Assurance | Manual testing, defect reporting, test validation, troubleshooting |
+| Programming | Python, functions, loops, exception handling, modular application development |
+| Databases | SQL, MySQL, DynamoDB Local, Boto3, CRUD, relational database design, joins, views, stored procedures, triggers |
+| REST APIs | FastAPI, Pydantic, Uvicorn, HTTP methods, JSON, curl, HTTP status codes |
+| Quality Assurance | Manual testing, defect reporting, functional testing, negative testing, regression testing, root cause analysis |
+| Test Automation | pytest, unit testing, database integration testing, API testing, test fixtures |
+| Continuous Integration | GitHub Actions, YAML workflows, automated regression testing, CI troubleshooting |
 | Cloud Computing (Academic Labs) | AWS EC2, IAM, VPC, RDS, EBS, Lambda, CloudWatch |
-|Development Tools | Git, GitHub, Codespaces, VS Code, Docker |
-| Systems | Linux command line, AWS Session Manager |
-
+| Development Tools | Git, GitHub, Codespaces, VS Code, Docker, Docker Compose |
+| Systems | Linux command line, Bash, AWS Session Manager |
 
 ## Currently Learning
 
-- Web development
-- REST APIs, HTTP and JSON fundamentals
-- Software testing and test automation, including sanity and regression testing
-- Python application development
+- AWS cloud deployment and continuous delivery
+- Web application development
+- Advanced Python development and test automation
+- Software testing best practices through uTest Academy
+- Expanded API testing and test design techniques
 
 ## Career Interests
 
